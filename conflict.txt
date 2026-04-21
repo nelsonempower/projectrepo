@@ -1,2 +1,2 @@
 This is the shared project file.
-Line added on main branch.
+Line updated on main branch — causes conflict.
