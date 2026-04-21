@@ -1,0 +1,2 @@
+This file was added on the collaborator_update branch.
+It simulates a collaborator's contribution.
