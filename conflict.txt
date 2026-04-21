@@ -1,0 +1,2 @@
+This is the shared project file.
+Line added on main branch.
